@@ -1,0 +1,113 @@
+body {
+    font-family: Arial, sans-serif;
+    /* Aquí está donde hay la magia: un gradiente blanco al 70% de opacidad sobre tu imagen */
+    background-image: linear-gradient(rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.7)), url('img/fondo.png');
+    background-size: cover; /* Hace que la foto ocupe toda la pantalla */
+    background-position: center;
+    background-attachment: fixed; /* Evita que el fondo se mueva al hacer scroll */
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+main {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 500px;
+}
+
+h1, h2 {
+    text-align: center;
+    color: #333;
+}
+
+.campo {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #444;
+}
+
+input[type="text"], input[type="email"], input[type="number"], input[type="date"], select, textarea {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #0056b3;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #004494;
+}
+
+/* Clases de validación estudiadas */
+.texto-error {
+    color: red;
+    font-size: 0.85em;
+    margin-top: 4px;
+    min-height: 16px;
+}
+
+.input-error {
+    border: 2px solid red !important;
+}
+
+.input-ok {
+    border: 2px solid green !important;
+}
+
+.mensaje-error {
+    background-color: rgb(246, 134, 153);
+    border: 1px solid red;
+    padding: 10px;
+    border-radius: 4px;
+    margin-top: 15px;
+    text-align: center;
+}
+
+.mensaje-ok {
+    background-color: rgb(175, 247, 175);
+    border: 1px solid green;
+    padding: 10px;
+    border-radius: 4px;
+    margin-top: 15px;
+    text-align: center;
+}
+
+.lista {
+    padding-left: 20px;
+}
+
+.lista li {
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.lista button {
+    width: auto;
+    margin-top: 0;
+    padding: 5px 10px;
+    background-color: #dc3545;
+    font-size: 14px;
+}

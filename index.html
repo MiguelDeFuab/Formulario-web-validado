@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos.css">
+    <title>Inscripción al Evento Tecnológico</title>
+</head>
+<body>
+    <main>
+        <h1>Registro para el Hackathon</h1>
+
+        <form id="formularioRegistro" novalidate>
+            <div class="campo">
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre" required minlength="5" pattern="[a-zA-ZáéíóúÁÉÍÓÚñÑ\s]+">
+                <div id="errorNombre" class="texto-error"></div>
+            </div>
+
+            <div class="campo">
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" required>
+                <div id="errorCorreo" class="texto-error"></div>
+            </div>
+
+            <div class="campo">
+                <label for="edad">Edad</label>
+                <input type="number" id="edad" required min="16" max="99">
+                <div id="errorEdad" class="texto-error"></div>
+            </div>
+
+            <div class="campo">
+                <label for="fecha">Fecha de asistencia</label>
+                <input type="date" id="fecha" required>
+                <div id="errorFecha" class="texto-error"></div>
+            </div>
+
+            <div class="campo">
+                <label for="tipoEntrada">Tipo de entrada</label>
+                <select id="tipoEntrada" required>
+                    <option value="">--- Elige una opción ---</option>
+                    <option value="NORMAL">Normal</option>
+                    <option value="ESTUDIANTE">Estudiante</option>
+                    <option value="VIP">VIP</option>
+                </select>
+                <div id="errorTipoEntrada" class="texto-error"></div>
+            </div>
+
+            <div class="campo">
+                <label for="motivacion">¿Por qué quieres asistir?</label>
+                <textarea id="motivacion" rows="3" required minlength="10"></textarea>
+                <div id="errorMotivacion" class="texto-error"></div>
+            </div>
+
+            <div class="campo">
+                <label>
+                    <input type="checkbox" id="condiciones" required>
+                    Acepto las normas del evento *
+                </label>
+                <div id="errorCondiciones" class="texto-error"></div>
+            </div>
+
+            <button type="submit">Enviar inscripción</button>
+        </form>
+
+        <div id="mensajes"></div>
+        
+        <h2>Asistentes confirmados</h2>
+        <ul class="lista" id="listaInscripciones"></ul>
+    </main>
+
+    <script src="registro.js"></script>
+</body>
+</html>
